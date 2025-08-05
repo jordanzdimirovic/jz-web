@@ -1,0 +1,69 @@
+pre code {
+  display: block;
+  background-color: #000;
+  color: #fff;
+  font-family: Consolas, Monaco, 'Courier New', monospace;
+  font-size: 0.95em;
+  padding: 1em;
+  border-radius: 5px;
+  overflow-x: auto;
+  line-height: 1.5;
+  margin: 1em 0;
+  white-space: pre-wrap; /* optional: wrap lines */
+  word-break: break-word; /* prevent overflow on long lines */
+}
+
+/* General wrapper for blog content */
+article {
+  font-family: 'Georgia', 'Times New Roman', serif;
+  font-size: 1.125rem;
+  line-height: 1.75;
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  font-weight: 700;
+  line-height: 1.3;
+  scroll-margin-top: 6rem; /* for anchor links */
+}
+
+.content {
+    margin-top: 1.5rem;
+ }
+
+.content h1,
+.content h2,
+.content h3,
+.content h4,
+.content h5,
+.content h6 {
+  margin-top: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+
+h1 { font-size: 2.25rem; }
+h2 { font-size: 1.75rem; }
+h3 { font-size: 1.5rem; }
+h4 { font-size: 1.25rem; }
+h5 { font-size: 1.125rem; }
+h6 { font-size: 1rem; }
+
+.content p {
+    margin-top: 10;
+}
+
+.content ul {
+    list-style-type: circle;
+    padding-inline-start: 3rem;
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
